@@ -1,0 +1,17 @@
+{
+  "dashboard": {
+    "title": "Hybrid Investment Ecosystem",
+    "panels": [
+      {
+        "type": "graph",
+        "title": "API Response Times",
+        "targets": [
+          {
+            "expr": "http_request_duration_seconds",
+            "legendFormat": "{{handler}}"
+          }
+        ]
+      }
+    ]
+  }
+}

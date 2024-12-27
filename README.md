@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# hie-hybridinvestmentecosystem
+
+## Project Structure
+
+- **backend/**: Contains the Python FastAPI backend.
+  - **functions/**: Logic for API endpoints and other backend processes.
+  - **venv/**: Python virtual environment containing dependencies for the backend.
+
+- **public/**: Static files like images and fonts for the project.
+
+- **src/**:
+  - **api/**: Route Handlers for managing server-side requests. Replaces traditional API routes.
+  - **components/**: React components used across the application.
+  - **constants/**: Application-wide constants.
+  - **context/**: Contains the Context API for state management across components.
+  - **lib/actions/**: Client and server-side actions, such as API calls or business logic.
+  - **styles/**: CSS and Tailwind files for styling the application.
+  - **types/**: TypeScript types and interfaces for type safety across the project.
+
+- **styles/**: Additional global and theme CSS files for the project.
+
+## Dependencies
+- Next.js
+- NextUI
+- Tailwind CSS
+- ESLint
+- Prettier
+- FastAPI (Backend)
+- Python3 (Backend)
+- Uvicorn (FastAPI server)
+- Motor (MongoDB async driver)
+- Asyncpg (PostgreSQL async driver)
+- SQLAlchemy
+- OpenAI API client
+- Discord.py
+- Python dotenv
+- Clerk for social media logins
 
 ## Getting Started
 
-First, run the development server:
+### Running the Frontend (Next.js)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. Install Node.js dependencies:
+   ```bash
+   npm install
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Run the development server:
+   ```bash
+   npm run dev
+   `
+3. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Running the Backend (FastAPI)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Navigate to the `backend` folder:
+   ```bash
+   cd backend
+   ```
 
-## Learn More
+2. Activate the Python virtual environment:
+   ```bash
+   source venv/bin/activate
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+3. Install Python dependencies (if not already installed):
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+4. Run the FastAPI server:
+   ```bash
+   uvicorn main:app --reload
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+5. Open [http://localhost:8000](http://localhost:8000) to view the backend API.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

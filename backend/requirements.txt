@@ -1,0 +1,17 @@
+fastapi==0.95.2
+uvicorn==0.21.1
+pydantic==1.10.2
+motor==3.1.1
+asyncpg==0.25.0
+sqlalchemy==1.4.39
+transformers==4.21.3
+tensorflow==2.9.1
+keras==2.9.1
+scikit-learn==1.0.2
+textblob==0.17.1
+tweepy==4.9.0
+python-dotenv==1.0.0
+redis==4.3.4
+requests==2.31.0
+binance==1.0.15
+coinbase==2.1.0
