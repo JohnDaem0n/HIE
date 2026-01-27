@@ -1,4 +1,4 @@
-# hie-hybridinvestmentecosystem
+# HIE-Hybrid Investment Ecosystem
 
 ## Project Structure
 
