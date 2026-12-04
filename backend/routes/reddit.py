@@ -1,3 +1,4 @@
+from backend.services import reddit_service
 from fastapi import APIRouter
 from services.reddit_service import RedditService
 
