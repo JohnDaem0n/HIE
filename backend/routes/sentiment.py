@@ -4,7 +4,7 @@ from services.twitter_service import TwitterSentimentService
 router = APIRouter()
 
 @router.get('/sentiment')
-async def fetch_sentiment(query: str)
+async def fetch_sentiment(query: str):
     """
     Fetch sentiment analysis for a query from Twitter data. 
     """
